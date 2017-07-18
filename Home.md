@@ -19,19 +19,19 @@
 
 #Build your image FROM DML/YOLO
 
-   Docker build -t variables_DOCKER_IMAGE_NAME:1.0 .
+    Docker build -t variables_DOCKER_IMAGE_NAME:1.0 .
 
 #run a new container with mapping the container repository with your host repository
 
-   Docker run -it -d --name variables_DOCKER_CONTAINER_NAME -v /YOLO/test_data:/root/darknet/test_data 
+    Docker run -it -d --name variables_DOCKER_CONTAINER_NAME -v /YOLO/test_data:/root/darknet/test_data 
    variables_DOCKER_IMAGE_NAME
 
 #test the detection algorithm 
 
-   Docker exec $variables_DOCKER_CONTAINER_NAME ./darknet detect cfg/yolo.cfg yolo.weights $variables_INPUT_IMAGE
+    Docker exec $variables_DOCKER_CONTAINER_NAME ./darknet detect cfg/yolo.cfg yolo.weights $variables_INPUT_IMAGE
 
 #copie and paste the result in your host repository
 
-   Docker cp $variables_DOCKER_CONTAINER_NAME:/root/darknet/predictions.png $variables_OUTPUT_IMAGE
+    Docker cp $variables_DOCKER_CONTAINER_NAME:/root/darknet/predictions.png $variables_OUTPUT_IMAGE
 
 #check now your output image to visualize the detection result
