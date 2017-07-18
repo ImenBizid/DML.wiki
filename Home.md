@@ -2,7 +2,8 @@
 # Testing the YOLO object detection API
 
 #clone this project
-git clone https://github.com/ImenBizid/DML.git
+
+    git clone https://github.com/ImenBizid/DML.git
 
 
 #define these variables
