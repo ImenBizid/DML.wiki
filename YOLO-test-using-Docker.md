@@ -9,7 +9,7 @@ Clone this project
 Define these variables
 
     INPUT_IMAGE=test_data/melissani.jpg
-    OUTPUT_IMAGE=YOLO/test_data/result.jpg
+    OUTPUT_IMAGE=test_data/result.jpg
     YOLO_demo=YOLO_demo
     DOCKER_IMAGE= darknet
     export variables_DOCKER_IMAGE_NAME=${DOCKER_IMAGE}
@@ -22,8 +22,9 @@ Build your image FROM DML/YOLO
     Docker build -t variables_DOCKER_IMAGE_NAME:1.0 .
 
 Run a new container with mapping the container repository with your host repository
+the folder test_data must be a shared directory with docker (You can add it Docker -> Preferences -> File Sharing ..)
 
-    Docker run -it -d --name variables_DOCKER_CONTAINER_NAME -v /YOLO/test_data:/root/darknet/test_data 
+    Docker run -it -d --name variables_DOCKER_CONTAINER_NAME -v test_data:/root/darknet/test_data 
    variables_DOCKER_IMAGE_NAME
 
 Test the detection algorithm 
