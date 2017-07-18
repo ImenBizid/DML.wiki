@@ -11,7 +11,7 @@ Define these variables
     INPUT_IMAGE=test_data/melissani.jpg
     OUTPUT_IMAGE=test_data/result.jpg
     YOLO_demo=YOLO_demo
-    DOCKER_IMAGE= darknet
+    DOCKER_IMAGE=darknet
     export variables_DOCKER_IMAGE_NAME=${DOCKER_IMAGE}
     export variables_DOCKER_CONTAINER_NAME=${YOLO_demo}
     export variables_INPUT_IMAGE=${INPUT_IMAGE}
