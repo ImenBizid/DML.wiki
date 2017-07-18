@@ -19,13 +19,13 @@ Define these variables
 
 Build your image FROM DML/YOLO
 
-    Docker build -t variables_DOCKER_IMAGE_NAME:1.0 .
+    Docker build -t $variables_DOCKER_IMAGE_NAME:1.0 .
 
 Run a new container with mapping the container repository with your host repository
 the folder test_data must be a shared directory with docker (You can add it Docker -> Preferences -> File Sharing ..)
 
-    Docker run -it -d --name variables_DOCKER_CONTAINER_NAME -v test_data:/root/darknet/test_data 
-   variables_DOCKER_IMAGE_NAME
+    Docker run -it -d --name $variables_DOCKER_CONTAINER_NAME -v test_data:/root/darknet/test_data 
+   $variables_DOCKER_IMAGE_NAME
 
 Test the detection algorithm 
 
